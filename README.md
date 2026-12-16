@@ -13,8 +13,8 @@ The manuscript is **not** hosted in this repository. It is published open access
 
 | | |
 | --- | --- |
-| **Zenodo** | |
-| **ResearchGate** | |
+| **Zenodo** | Swanagon, D. (2026). The Boundary Replaces Infinity: Relational Lysis and Burgers' Equation without the Continuum (Version 1). Zenodo. https://doi.org/10.5281/zenodo.25306674 |
+| **ResearchGate** |https://www.researchgate.net/publication/419419912_The_Boundary_Replaces_Infinity_Relational_Lysis_and_Burgers'_Equation_without_the_Continuum|
 
 This repository contains only the experiments behind the paper's appendices and their recorded output, so that any claim in the paper can be re-run and checked independently.
 
