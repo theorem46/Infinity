@@ -1,0 +1,64 @@
+Table H1 - injected faults
+  H.01 pairing resolves the greater side instead of the matched units rl_core.py           B:FAIL D:pass  -> caught
+  H.02 orientation ignored: residual taken as the unsigned total      rl_core.py           B:FAIL D:FAIL E:FAIL  -> caught
+  H.03 aggregate displaced R/Q: its member count dropped              rl_core.py           E:FAIL A2:FAIL K:FAIL  -> caught
+  H.04 aggregate moves at the mean of its two outer contents          rl_core.py           E:FAIL K:FAIL  -> caught
+  H.05 pairing read as removal: resolved units not kept               rl_core.py           D:FAIL E:FAIL  -> caught
+  H.06 convergence read in the wrong orientation                      rl_core.py           C:FAIL D:FAIL K:FAIL  -> caught
+  H.07 the latest meeting processed first                             rl_core.py           C:FAIL D:FAIL E:FAIL K:FAIL  -> caught
+  H.08 contents meeting at one stage and address split into pairs     rl_core.py           D:FAIL E:pass K:pass  -> caught
+  H.09 meeting address read at stage 0 (motion forgotten)             rl_core.py           D:FAIL E:FAIL  -> caught
+  H.10 positions read one stage late                                  rl_core.py           D:FAIL E:FAIL  -> caught
+  H.11 resolution misread (Q + 1)                                     rl_core.py           C:FAIL E:FAIL A2:FAIL  -> caught
+  H.12 a float enters the primitive tier                              rl_core.py           A:FAIL  -> caught
+  H.13 positions asserted half a cell off                             common.py            C:FAIL D:FAIL  -> caught
+  H.14 data asserted with the wrong orientation                       common.py            C:FAIL D:FAIL  -> caught
+  H.15 data asserted at half scale                                    common.py            D:FAIL E:FAIL A2:FAIL  -> caught
+  H.16 the derivative is not a continuum object                       A1_withdrawal.py     A:FAIL  -> caught
+  H.17 the centre x_c dropped from the encoding                       B_weights.py         B:FAIL  -> caught
+  H.18 Fibonacci brackets swapped                                     F_resolution.py      F:FAIL  -> caught
+  H.19 methods.py borrows the RL core                                 methods.py           G:FAIL  -> caught
+  H.20 Godunov flux without its entropy branch                        methods.py           G:FAIL A2:FAIL  -> caught
+  H.21 one parcel removed from the assertion                          common.py            C:FAIL D:FAIL E:FAIL  -> caught
+  H.22 reading law: aggregate address not divided by its member count G_solvers.py         G:FAIL  -> caught
+  H.23 reading law: order ignored, no aggregate composed              G_solvers.py         G:FAIL  -> caught
+  H.24 Toda: the stage law loses its pair symmetry (half force)       I_toda.py            T:FAIL  -> caught
+  H.25 Toda: one held end content released                            I_toda.py            T:FAIL  -> caught
+  H.26 Toda: the pre-registration altered after hashing               I_toda_prereg.json   T:FAIL  -> caught
+  H.27 classical sticky-particle model: a cluster does not keep its momentum methods.py           G:FAIL K:FAIL  -> caught
+  H.28 classical tests: the shock reference taken at the left state   K_stress.py          K:FAIL  -> caught
+  H.29 the reading charged beyond one pass (a block re-read at every parcel) G_solvers.py         G:FAIL  -> caught
+Table H2 - empty workload
+Table H3 - reproducibility
+Table H4 - verdicts. All of 31 checks pass.
+  [PASS] baseline: protocol A passes unmutated
+  [PASS] baseline: protocol A2 passes unmutated
+  [PASS] baseline: protocol B passes unmutated
+  [PASS] baseline: protocol C passes unmutated
+  [PASS] baseline: protocol D passes unmutated
+  [PASS] baseline: protocol E passes unmutated
+  [PASS] baseline: protocol F passes unmutated
+  [PASS] baseline: protocol G passes unmutated
+  [PASS] baseline: protocol T passes unmutated
+  [PASS] baseline: protocol K passes unmutated
+  [PASS] every injected fault is caught by a named protocol  (29 of 29)
+  [PASS] protocol A refuses an empty assertion (exits non-zero)
+  [PASS] protocol B refuses an empty assertion (exits non-zero)
+  [PASS] protocol C refuses an empty assertion (exits non-zero)
+  [PASS] protocol D refuses an empty assertion (exits non-zero)
+  [PASS] protocol E refuses an empty assertion (exits non-zero)
+  [PASS] protocol F refuses an empty assertion (exits non-zero)
+  [PASS] protocol G refuses an empty assertion (exits non-zero)
+  [PASS] protocol A2 refuses an empty assertion (exits non-zero)
+  [PASS] protocol T refuses an empty assertion (exits non-zero)
+  [PASS] protocol K refuses an empty assertion (exits non-zero)
+  [PASS] protocol A: log byte-identical across hash seeds 0, 1, random
+  [PASS] protocol A2: log byte-identical across hash seeds 0, 1, random
+  [PASS] protocol B: log byte-identical across hash seeds 0, 1, random
+  [PASS] protocol C: log byte-identical across hash seeds 0, 1, random
+  [PASS] protocol D: log byte-identical across hash seeds 0, 1, random
+  [PASS] protocol E: log byte-identical across hash seeds 0, 1, random
+  [PASS] protocol F: log byte-identical across hash seeds 0, 1, random
+  [PASS] protocol G: log byte-identical across hash seeds 0, 1, random
+  [PASS] protocol T: log byte-identical across hash seeds 0, 1, random
+  [PASS] protocol K: log byte-identical across hash seeds 0, 1, random

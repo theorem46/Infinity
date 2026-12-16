@@ -1,0 +1,25 @@
+Table C1 - protocol mapping
+  C.1    | Sec 5      | P1 Cor 14.2, Def 21.1              | constant displacement per stage (rendered: Thm 59.1): x_next + x_prior = 2x for every parcel, integer stages
+  C.2    | Sec 5      | Theorem 1; P1 Thm 26.3(i)          | every adjacent separation positive before the first meeting
+  C.3    | Sec 5      | Theorem 1                          | first meeting: the pair straddling pi, at the address of pi; two routes
+  C.4    | Sec 5      | Theorem 1 (rendering)              | t_m within the data-resolution bound of (a/2)/sin(a/2), > 1
+  C.5    | Sec 2      | Postulate 43.1 (R1)                | (t_m - 1) M^2 -> pi^2/6: t* = 1 only in the limit a -> 0
+Table C2 - structural outputs and verdicts. All of 18 checks pass.
+  [PASS] C.1 M=64: inertia law exact for every parcel
+  [PASS] C.2 M=64: every adjacent separation positive before the first meeting
+  [PASS] C.3 M=64: first meeting is the pair straddling pi, at the address of pi, by two routes
+  [PASS] C.4 M=64: t_m = 1.000401708163 vs (a/2)/sin(a/2) = 1.000401708155  (bound 1.0e-11)
+  [PASS] C.1 M=256: inertia law exact for every parcel
+  [PASS] C.2 M=256: every adjacent separation positive before the first meeting
+  [PASS] C.3 M=256: first meeting is the pair straddling pi, at the address of pi, by two routes
+  [PASS] C.4 M=256: t_m = 1.000025100120 vs (a/2)/sin(a/2) = 1.000025100143  (bound 4.1e-11)
+  [PASS] C.1 M=1024: inertia law exact for every parcel
+  [PASS] C.2 M=1024: every adjacent separation positive before the first meeting
+  [PASS] C.3 M=1024: first meeting is the pair straddling pi, at the address of pi, by two routes
+  [PASS] C.4 M=1024: t_m = 1.000001568722 vs (a/2)/sin(a/2) = 1.000001568733  (bound 1.6e-10)
+  [PASS] C.1 M=4096: inertia law exact for every parcel
+  [PASS] C.2 M=4096: every adjacent separation positive before the first meeting
+  [PASS] C.3 M=4096: first meeting is the pair straddling pi, at the address of pi, by two routes
+  [PASS] C.4 M=4096: t_m = 1.000000097710 vs (a/2)/sin(a/2) = 1.000000098046  (bound 6.5e-10)
+  [PASS] C.5 (t_m - 1) M^2 approaches pi^2/6 monotonically: t* = 1 is the limit a -> 0, not a stage  (M=64: 1.64539660, M=256: 1.64496297, M=1024: 1.64493587, M=4096: 1.64493418; pi^2/6 = 1.64493407)
+  [PASS] fault caught: coincident contents at genesis violate C.2

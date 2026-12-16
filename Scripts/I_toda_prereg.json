@@ -1,0 +1,17 @@
+{
+ "case": "Toda lattice: exact one-soliton solution (Toda 1967) against the asserted chain and the Korteweg-de Vries continuum",
+ "fixed_before_any_comparison": "2026-12-15",
+ "inputs": {"a": 1, "b": 1, "m": 1, "h": 1, "kappa": [0.25, 0.5, 1.0, 1.5, 2.0]},
+ "reference": "y_n(t) = (1/b) ln(tau_{n-1}/tau_n), tau_n = 1 + exp(2(kappa (n - n0) - beta t)), beta = sqrt(a b / m) sinh(kappa); verified against the lattice equations at 50 digits (residual < 1e-40) before use",
+ "assertion": "M = 64 masses of equal standing; consecutive masses in contact carrying the lattice's relation T(r) = a (1 - exp(-b r)); the two end contents held with the reference motion asserted as boundary data; the first two stages asserted from the reference",
+ "stage_law": "pair-symmetric: y_next + y_prior = 2 y + tau^2 F(y) / m (Paper 1 Def 47.1)",
+ "stage": "tau = 2^-10; second-order check against tau = 2^-9",
+ "run": {"n0": 12, "travel_sites": 36},
+ "continuum": "KdV soliton of the same amplitude: r = -A sech^2((x - x0 - V t)/W), A = (2/b) ln cosh(kappa), V = c0 (1 + b A / 6), W = h / sqrt(b A), c0 = h sqrt(a b / m)",
+ "registered_predictions": {
+  "P1": "the boundary resolution stays within 1e-3 of the soliton amplitude at every spring, at every kappa, after the full travel",
+  "P2": "the boundary departure falls by a factor between 3 and 5 when the stage is halved (second order)",
+  "P3": "the KdV speed departure is below 1e-3 at kappa = 0.25 (close in)",
+  "P4": "the KdV speed departure and the KdV strain departure after travel both increase with kappa (further out)"
+ }
+}

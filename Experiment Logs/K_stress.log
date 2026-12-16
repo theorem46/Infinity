@@ -1,0 +1,50 @@
+Table K1 - protocol mapping
+  K.0    | Method     | worked example                     | the example worked by hand in the method section, by all three routes
+  K.1    | Sec 6      | Prop 6.3(i)                        | Riemann shock: displacement, address and membership equal the classical shock exactly
+  K.2    | Sec 6      | Prop 6.3(ii)                       | Riemann rarefaction: no meeting, empty gap, bounding line within D/(2+kD) of the fan
+  K.3    | Sec 6      | Prop 6.3(v)                        | two shocks merge at the classical stage and address, exactly
+  K.4    | Sec 6      | Prop 6.3(v)                        | shock overtaken by a rarefaction: exact, then within 1/20 spacing of sqrt(2Lt)
+  K.5    | Sec 6      | Prop 6.3(iii)                      | Rankine-Hugoniot within the derived bound; ledger exact
+  K.6    | Sec 6      | Prop 6.3(iv)                       | arrival, reading and the classical sticky-particle model agree exactly
+  K.7    | App H      | mutation                           | inertia dropped, orientation reversed, elastic rule, bound halved: each caught
+Table K2 - structural outputs and verdicts. All of 40 checks pass.
+  [PASS] workload: every list of the protocol is non-empty  (7 shocks, 6 fans, 4 merges, 4 pulses, 18 smooth rows, 400 random and 9 edge instances)
+  [PASS] K.0 worked example: free addresses 7, 5, 5, 3, 11 read as addresses 5, 5, 5, 5, 11 by the arrival, the reading and the classical model
+  [PASS] K.0 worked example: one aggregate of four with signed count 4 and displacement 1/2; meetings at stages 1, 1 and 4/3, passed over by the reading
+  [PASS] K.1 shock UL=10 UR=0 Q=10: displacement (UL+UR)/(2Q), address and membership exact at every stage  (161 stages, speed 1/2)
+  [PASS] K.1 shock UL=30 UR=10 Q=10: displacement (UL+UR)/(2Q), address and membership exact at every stage  (161 stages, speed 2)
+  [PASS] K.1 shock UL=0 UR=-20 Q=10: displacement (UL+UR)/(2Q), address and membership exact at every stage  (161 stages, speed -1)
+  [PASS] K.1 shock UL=20 UR=-20 Q=10: displacement (UL+UR)/(2Q), address and membership exact at every stage  (161 stages, speed 0)
+  [PASS] K.1 shock UL=7 UR=2 Q=10: displacement (UL+UR)/(2Q), address and membership exact at every stage  (161 stages, speed 9/20)
+  [PASS] K.1 shock UL=-1 UR=-6 Q=3: displacement (UL+UR)/(2Q), address and membership exact at every stage  (161 stages, speed -7/6)
+  [PASS] K.1 shock UL=1000000000000 UR=-300000000000 Q=1000000000000: displacement (UL+UR)/(2Q), address and membership exact at every stage  (161 stages, speed 7/20)
+  [PASS] K.2 fan UL=0 UR=10 Q=10: no meeting, empty gap, bounding line within D/(2+kD) of the fan (attained at its edges)  (300 stages, 0 meetings, largest bound 0.4286)
+  [PASS] K.2 fan UL=0 UR=10 Q=10: the bound is below 1/k and decreases at every stage
+  [PASS] K.2 fan UL=-10 UR=10 Q=10: no meeting, empty gap, bounding line within D/(2+kD) of the fan (attained at its edges)  (300 stages, 0 meetings, largest bound 0.7500)
+  [PASS] K.2 fan UL=-10 UR=10 Q=10: the bound is below 1/k and decreases at every stage
+  [PASS] K.2 fan UL=-3 UR=4 Q=10: no meeting, empty gap, bounding line within D/(2+kD) of the fan (attained at its edges)  (300 stages, 0 meetings, largest bound 0.3134)
+  [PASS] K.2 fan UL=-3 UR=4 Q=10: the bound is below 1/k and decreases at every stage
+  [PASS] K.2 fan UL=10 UR=30 Q=10: no meeting, empty gap, bounding line within D/(2+kD) of the fan (attained at its edges)  (300 stages, 0 meetings, largest bound 0.7500)
+  [PASS] K.2 fan UL=10 UR=30 Q=10: the bound is below 1/k and decreases at every stage
+  [PASS] K.2 fan UL=-6 UR=-1 Q=3: no meeting, empty gap, bounding line within D/(2+kD) of the fan (attained at its edges)  (300 stages, 0 meetings, largest bound 0.6522)
+  [PASS] K.2 fan UL=-6 UR=-1 Q=3: the bound is below 1/k and decreases at every stage
+  [PASS] K.2 fan UL=-300000000000 UR=1000000000000 Q=1000000000000: no meeting, empty gap, bounding line within D/(2+kD) of the fan (attained at its edges)  (300 stages, 0 meetings, largest bound 0.5342)
+  [PASS] K.2 fan UL=-300000000000 UR=1000000000000 Q=1000000000000: the bound is below 1/k and decreases at every stage
+  [PASS] K.3 merge, middle count 10: both shocks, the merge stage and the merged shock exact  (217 comparisons, 109 after the merge)
+  [PASS] K.3 merge, middle count 11: both shocks, the merge stage and the merged shock exact  (223 comparisons, 103 after the merge)
+  [PASS] K.3 merge, middle count 7: both shocks, the merge stage and the merged shock exact  (169 comparisons, 97 after the merge)
+  [PASS] K.3 merge, middle count 1: both shocks, the merge stage and the merged shock exact  (145 comparisons, 145 after the merge)
+  [PASS] K.4 pulse of 10 parcels: exact while t <= 2L; within 1/20 spacing of xa + sqrt(2Lt) after  (17 stages exact, 411 stages after, largest deviation 0.0051 of a spacing)
+  [PASS] K.4 pulse of 11 parcels: exact while t <= 2L; within 1/20 spacing of xa + sqrt(2Lt) after  (19 stages exact, 409 stages after, largest deviation 0.0040 of a spacing)
+  [PASS] K.4 pulse of 25 parcels: exact while t <= 2L; within 1/20 spacing of xa + sqrt(2Lt) after  (43 stages exact, 385 stages after, largest deviation 0.0020 of a spacing)
+  [PASS] K.4 pulse of 1 parcels: exact while t <= 2L; within 1/20 spacing of xa + sqrt(2Lt) after  (1 stages exact, 427 stages after, largest deviation 0.0291 of a spacing)
+  [PASS] K.5 smooth data: every aggregate within the derived Rankine-Hugoniot bound  (18 aggregates over 18 rows, largest deviation/bound 0.638)
+  [PASS] K.5 smooth data: the signed-count ledger is exact at every row
+  [PASS] K.6 arrival, reading and the classical sticky-particle model agree exactly on every instance  (409 instances, 276 with an aggregate of three or more)
+  [PASS] K.5 adversarial instances: every aggregate within the derived Rankine-Hugoniot bound  (666 aggregates, largest deviation/bound 0.864)
+  [PASS] K.5 adversarial instances: the signed-count ledger is exact on every instance
+  [PASS] K.5 Lemma 5.3(i)-(ii) directly: every aggregate stands at the centre of its members' free addresses; every leading run at or above it, every trailing run at or below  (1035 aggregates, smooth and adversarial)
+  [PASS] K.7 fault caught: aggregate displaced R/Q (inertia per member dropped) fails K.1
+  [PASS] K.7 fault caught: orientation reversed forms an expansion shock and fails K.2
+  [PASS] K.7 fault caught: the classical model with an elastic rule disagrees with the arrival
+  [PASS] K.7 fault caught: the Rankine-Hugoniot bound halved is violated (the bound is not slack by two)  (35 violations)

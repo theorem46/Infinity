@@ -1,0 +1,33 @@
+Table T1 - protocol mapping
+  T.0      | pre-registration | inputs, grid, stage, bounds read from the hashed record
+  T.1      | reference        | exact soliton verified against the lattice equations at 50 digits
+  T.2-T.3  | P1, P2           | boundary resolution within the registered bound; second-order in the stage
+  T.4-T.5  | P3, P4           | KdV continuum: close in and further out
+  T.6      | faults           | linearised relation, first-order stage law: each caught
+
+Table T3 - after 36 sites of travel (departures relative to the soliton amplitude; stage tau = 2^-10)
+  kappa   bA      width (sites)   boundary   stage-halving factor   KdV speed   KdV strain
+  0.25   0.0619     4.00           9.2e-08     4.01                   -0.01%      0.54%
+  0.50   0.2402     2.00           4.6e-07     4.00                   -0.21%      4.02%
+  1.00   0.8676     1.00           1.9e-06     4.00                   -2.60%     49.43%
+  1.50   1.7109     0.67           4.5e-06     4.00                   -9.47%     99.95%
+  2.00   2.6500     0.50           9.1e-06     4.00                  -20.50%    100.00%
+
+Table T2 - structural outputs and verdicts. All of 17 checks pass.
+  [PASS] T.0 the pre-registration is the hashed record (refuses to run otherwise)  (SHA-256 c90f5ace2fb23632)
+  [PASS] T.1 the reference satisfies the lattice equations at 50 digits (residual < 1e-40)  (max residual 2.0e-58)
+  [PASS] T.2 kappa=0.25: P1 the boundary stays within 1e-3 of the amplitude at every spring after 36 sites  (9.2e-08)
+  [PASS] T.3 kappa=0.25: P2 halving the stage reduces the departure by a factor in [3, 5]  (factor 4.01)
+  [PASS] T.2 kappa=0.5: P1 the boundary stays within 1e-3 of the amplitude at every spring after 36 sites  (4.6e-07)
+  [PASS] T.3 kappa=0.5: P2 halving the stage reduces the departure by a factor in [3, 5]  (factor 4.00)
+  [PASS] T.2 kappa=1.0: P1 the boundary stays within 1e-3 of the amplitude at every spring after 36 sites  (1.9e-06)
+  [PASS] T.3 kappa=1.0: P2 halving the stage reduces the departure by a factor in [3, 5]  (factor 4.00)
+  [PASS] T.2 kappa=1.5: P1 the boundary stays within 1e-3 of the amplitude at every spring after 36 sites  (4.5e-06)
+  [PASS] T.3 kappa=1.5: P2 halving the stage reduces the departure by a factor in [3, 5]  (factor 4.00)
+  [PASS] T.2 kappa=2.0: P1 the boundary stays within 1e-3 of the amplitude at every spring after 36 sites  (9.1e-06)
+  [PASS] T.3 kappa=2.0: P2 halving the stage reduces the departure by a factor in [3, 5]  (factor 4.00)
+  [PASS] T.4 P3 close in: the KdV speed departure at kappa = 0.25 is below 1e-3  (-1.38e-04)
+  [PASS] T.5 P4 further out: the KdV speed departure increases with kappa
+  [PASS] T.5 P4 further out: the KdV strain departure after travel increases with kappa
+  [PASS] T.6 fault caught: the relation linearised (harmonic springs) breaks P1 or P2  (departure 9.9e-01 of the amplitude; stage-halving factor 1.00)
+  [PASS] T.6 fault caught: a first-order stage law breaks P1 or P2  (departure 3.0e-02 of the amplitude; stage-halving factor 2.09)

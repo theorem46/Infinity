@@ -1,0 +1,38 @@
+Table E1 - protocol mapping
+  E.1    | Sec 5      | Theorem 3                          | RL arrival equals an independent exact route, parcel by parcel
+  E.2    | Sec 5      | P1 Thm 18.5, Def 18.1, Thm 18.6    | nonzero residuals; resolved + standing = asserted units
+  E.3    | Sec 5      | P1 Thms 18.1, 18.5, Lemma 19.1     | signed count and momentum conserved exactly (rendered: 59.2, 59.4)
+  E.4    | Sec 5      | Lemma 3.4; P1 Cor 14.2, Def 21.1   | order preserved; free parcels exactly on their characteristics
+  E.5    | Sec 6      | rendering tier                     | aggregate position against the classical entropy shock
+  E.6    | App H      | mutation                           | mean-of-two speed, elastic separation, removal: each caught
+Table E2 - structural outputs and verdicts. All of 30 checks pass.
+  [PASS] E.0 M=64: data asymmetric; workload nonempty
+  [PASS] E.1 M=64, t=1.5: RL arrival equals the independent route exactly  (30 meetings)
+  [PASS] E.2 M=64, t=1.5: nonzero residuals; resolved + standing = asserted
+  [PASS] E.3 M=64, t=1.5: signed count and momentum conserved exactly
+  [PASS] E.4 M=64, t=1.5: order preserved; free parcels on characteristics
+  [PASS] E.1 M=64, t=3.0: RL arrival equals the independent route exactly  (47 meetings)
+  [PASS] E.2 M=64, t=3.0: nonzero residuals; resolved + standing = asserted
+  [PASS] E.3 M=64, t=3.0: signed count and momentum conserved exactly
+  [PASS] E.4 M=64, t=3.0: order preserved; free parcels on characteristics
+  [PASS] E.0 M=256: data asymmetric; workload nonempty
+  [PASS] E.1 M=256, t=1.5: RL arrival equals the independent route exactly  (123 meetings)
+  [PASS] E.2 M=256, t=1.5: nonzero residuals; resolved + standing = asserted
+  [PASS] E.3 M=256, t=1.5: signed count and momentum conserved exactly
+  [PASS] E.4 M=256, t=1.5: order preserved; free parcels on characteristics
+  [PASS] E.1 M=256, t=3.0: RL arrival equals the independent route exactly  (187 meetings)
+  [PASS] E.2 M=256, t=3.0: nonzero residuals; resolved + standing = asserted
+  [PASS] E.3 M=256, t=3.0: signed count and momentum conserved exactly
+  [PASS] E.4 M=256, t=3.0: order preserved; free parcels on characteristics
+  [PASS] E.0 M=1024: data asymmetric; workload nonempty
+  [PASS] E.1 M=1024, t=1.5: RL arrival equals the independent route exactly  (494 meetings)
+  [PASS] E.2 M=1024, t=1.5: nonzero residuals; resolved + standing = asserted
+  [PASS] E.3 M=1024, t=1.5: signed count and momentum conserved exactly
+  [PASS] E.4 M=1024, t=1.5: order preserved; free parcels on characteristics
+  [PASS] E.1 M=1024, t=3.0: RL arrival equals the independent route exactly  (752 meetings)
+  [PASS] E.2 M=1024, t=3.0: nonzero residuals; resolved + standing = asserted
+  [PASS] E.3 M=1024, t=3.0: signed count and momentum conserved exactly
+  [PASS] E.4 M=1024, t=3.0: order preserved; free parcels on characteristics
+  [PASS] E.5 aggregate within 3e-5 of the classical entropy shock at every row; within 2e-6 at M = 1024  (M=64 t=1.5: 3.822264 vs 3.822257 (31 members); M=64 t=3.0: 4.333002 vs 4.333029 (48 members); M=256 t=1.5: 3.822254 vs 3.822257 (124 members); M=256 t=3.0: 4.333029 vs 4.333029 (188 members); M=1024 t=1.5: 3.822256 vs 3.822257 (495 members); M=1024 t=3.0: 4.333027 vs 4.333029 (753 members))
+  [PASS] E.6 fault caught: mean_of_two
+  [PASS] E.6 fault caught: elastic

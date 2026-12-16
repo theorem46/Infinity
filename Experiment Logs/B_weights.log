@@ -1,0 +1,33 @@
+[PASS] sin: workload nonempty (32 meetings)
+[PASS] sin: B.1 X = D + S with D symmetric, S antisymmetric (exact)
+[PASS] sin: B.1 D_ij = 1/2 (x_i - x_j)^2, centre cancels (TB Lemma 7.1)
+[PASS] sin: B.1 S_ij = 1/2 (x_i - x_j)(x_i + x_j - 2x_c) (TB Lemma 9.1)
+[PASS] sin: B.1 D and S invariant under a uniform shift
+[PASS] sin: B.2 before the first meeting every adjacent positional Diamond is positive
+[PASS] sin: B.2 at every meeting stage the meeting contents coincide in address: positional D = 0
+[PASS] sin: B.3 operator (from D): symmetric, rows sum to zero, energy identity, connected (kernel = uniform)
+[PASS] sin: B.3 operator (uniform): symmetric, rows sum to zero, energy identity, connected (kernel = uniform)
+[PASS] sin: B.4 the Shadow does no work: v^T S v = 0 exactly (TB Thm 10.3)
+[PASS] sin: B.5 every part recounted from the asserted units (Lemma 19.1)  (32 meetings)
+[PASS] sin: B.5 D - |S| = matched units and 2|S| = residual at every meeting (PvNP Lemma 4.1)
+[PASS] sin: B.5 S = 0 exactly where the meeting exhausts (YM Prop 10.4)  (32 exhaust, 0 carry a residual)
+[PASS] asym: workload nonempty (60 meetings)
+[PASS] asym: B.1 X = D + S with D symmetric, S antisymmetric (exact)
+[PASS] asym: B.1 D_ij = 1/2 (x_i - x_j)^2, centre cancels (TB Lemma 7.1)
+[PASS] asym: B.1 S_ij = 1/2 (x_i - x_j)(x_i + x_j - 2x_c) (TB Lemma 9.1)
+[PASS] asym: B.1 D and S invariant under a uniform shift
+[PASS] asym: B.2 before the first meeting every adjacent positional Diamond is positive
+[PASS] asym: B.2 at every meeting stage the meeting contents coincide in address: positional D = 0
+[PASS] asym: B.3 operator (from D): symmetric, rows sum to zero, energy identity, connected (kernel = uniform)
+[PASS] asym: B.3 operator (uniform): symmetric, rows sum to zero, energy identity, connected (kernel = uniform)
+[PASS] asym: B.4 the Shadow does no work: v^T S v = 0 exactly (TB Thm 10.3)
+[PASS] asym: B.5 every part recounted from the asserted units (Lemma 19.1)  (60 meetings)
+[PASS] asym: B.5 D - |S| = matched units and 2|S| = residual at every meeting (PvNP Lemma 4.1)
+[PASS] asym: B.5 S = 0 exactly where the meeting exhausts (YM Prop 10.4)  (0 exhaust, 60 carry a residual)
+[PASS] sin: B.6 unit-level lysis: pairings = matched, unpaired = |residual|, nothing removed  (31 meetings)
+[PASS] sin: B.6 unit-level lysis independent of the order of the units
+[PASS] asym: B.6 unit-level lysis: pairings = matched, unpaired = |residual|, nothing removed  (59 meetings)
+[PASS] asym: B.6 unit-level lysis independent of the order of the units
+[PASS] fault caught: reading one orientation for both sides breaks Lemma 4.1
+[PASS] fault caught: dropping the centre x_c breaks shift invariance of S
+32/32 checks pass

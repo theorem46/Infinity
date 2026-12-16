@@ -1,0 +1,37 @@
+Table D1 - protocol mapping
+  D.1    | Sec 5      | Theorem 2; P4 Thm 7.3              | every meeting at one address pairs opposite orientations
+  D.2    | Sec 5      | Theorem 3; P1 Def 5.2              | every arrival exhausts; the aggregate rests at the address of pi
+  D.3    | Sec 5      | P1 Thm 18.5, Prop 14.1             | unit ledger: asserted units = resolved pairs (nothing removed)
+  D.4    | Sec 5      | P1 Thms 18.1, 18.5, Lemma 19.1     | signed count conserved; terminal residual order-independent
+  D.5    | Sec 6      | rendering tier                     | agreement with the classical entropy solution where anchored
+  D.6    | App H      | mutation                           | asymmetric datum and pairing-as-removal are caught
+Table D2 - structural outputs and verdicts. All of 29 checks pass.
+  [PASS] D.0 M=64: asserted data antisymmetric about pi; workload nonempty
+  [PASS] D.1 M=64: every meeting pairs opposite orientations at one address  (32 meetings)
+  [PASS] D.2 M=64: every arrival exhausts (residual zero)
+  [PASS] D.2 M=64: one aggregate, at rest at the address of pi, holding every parcel
+  [PASS] D.3 M=64: unit ledger closes, nothing removed
+  [PASS] D.4 M=64: signed count conserved
+  [PASS] D.4 M=64: terminal residual independent of arrival order (200 orders)
+  [PASS] D.5 M=64, t=1.5: shock address pi in both; same absorbed set; free parcels on characteristics  (30 absorbed, dev 6.8e-13)
+  [PASS] D.5 M=64, t=3.0: shock address pi in both; same absorbed set; free parcels on characteristics  (46 absorbed, dev 1.3e-12)
+  [PASS] D.0 M=256: asserted data antisymmetric about pi; workload nonempty
+  [PASS] D.1 M=256: every meeting pairs opposite orientations at one address  (128 meetings)
+  [PASS] D.2 M=256: every arrival exhausts (residual zero)
+  [PASS] D.2 M=256: one aggregate, at rest at the address of pi, holding every parcel
+  [PASS] D.3 M=256: unit ledger closes, nothing removed
+  [PASS] D.4 M=256: signed count conserved
+  [PASS] D.4 M=256: terminal residual independent of arrival order (200 orders)
+  [PASS] D.5 M=256, t=1.5: shock address pi in both; same absorbed set; free parcels on characteristics  (122 absorbed, dev 7.3e-13)
+  [PASS] D.5 M=256, t=3.0: shock address pi in both; same absorbed set; free parcels on characteristics  (186 absorbed, dev 1.5e-12)
+  [PASS] D.0 M=1024: asserted data antisymmetric about pi; workload nonempty
+  [PASS] D.1 M=1024: every meeting pairs opposite orientations at one address  (512 meetings)
+  [PASS] D.2 M=1024: every arrival exhausts (residual zero)
+  [PASS] D.2 M=1024: one aggregate, at rest at the address of pi, holding every parcel
+  [PASS] D.3 M=1024: unit ledger closes, nothing removed
+  [PASS] D.4 M=1024: signed count conserved
+  [PASS] D.4 M=1024: terminal residual independent of arrival order (200 orders)
+  [PASS] D.5 M=1024, t=1.5: shock address pi in both; same absorbed set; free parcels on characteristics  (488 absorbed, dev 7.3e-13)
+  [PASS] D.5 M=1024, t=3.0: shock address pi in both; same absorbed set; free parcels on characteristics  (742 absorbed, dev 1.5e-12)
+  [PASS] D.6 fault caught: one asymmetric datum leaves a nonzero residual
+  [PASS] D.6 fault caught: pairing read as removal leaves the ledger open

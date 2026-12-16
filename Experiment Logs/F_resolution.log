@@ -1,0 +1,19 @@
+Table F1 - protocol mapping
+  F.1    | Sec 5      | Theorem 5(i)                       | the first meeting is resolved only above a resolution fixed by the data
+  F.2    | Sec 5      | Theorem 5(i)                       | predicted threshold Q* separates unresolved from resolved
+  F.3    | Sec 5      | Theorem 5(ii); P1 Def 15.2         | every meeting on an integer stage; stage depth finite
+  F.4    | Sec 5      | Theorem 5(iii); P1 Thms 25.1-25.3  | per-stage transport within sqrt(2s), exactly
+  F.5    | App H      | mutation                           | a stage coarser than the bound is caught
+Table F2 - structural outputs and verdicts. All of 12 checks pass.
+  [PASS] F.1 M=1024: resolution 1e6 does not resolve the first meeting  (4 parcels meet first, t = 0.999987476)
+  [PASS] F.1 M=1024: resolutions 1e9 and 1e12 resolve it (the straddling pair, t > 1)  (t = 1.000001491472, 1.000001568722; t_m = 1.000001568733)
+  [PASS] F.2 predicted threshold Q* = t_m / (2 sin(a/2) (t_m - 1)) separates the two  (Q* = 1.039e+08)
+  [PASS] F.4 Fibonacci brackets enclose s: s_lo^2 + s_lo < 1 < s_hi^2 + s_hi (exact)  (s_lo = 1548008755920/2504730781961, s_hi = 956722026041/1548008755920)
+  [PASS] F.3 sin: every meeting falls on an integer stage at stage unit 1/L; L finite  (32 meetings, L has 171 digits)
+  [PASS] F.4 sin: per-stage transport within sqrt(2s) at the stage of the data (1/L)
+  [PASS] F.4 sin: per-stage transport within sqrt(2s) at the rendering stage (1)
+  [PASS] F.5 sin: fault caught: a stage coarser than the bound exceeds sqrt(2s)
+  [PASS] F.3 asym: every meeting falls on an integer stage at stage unit 1/L; L finite  (60 meetings, L has 683 digits)
+  [PASS] F.4 asym: per-stage transport within sqrt(2s) at the stage of the data (1/L)
+  [PASS] F.4 asym: per-stage transport within sqrt(2s) at the rendering stage (1)
+  [PASS] F.5 asym: fault caught: a stage coarser than the bound exceeds sqrt(2s)

@@ -1,0 +1,186 @@
+Table G1 - side by side (costs shown only where the gate passed)
+
+  data=sin  M=256  t=1.5  entropy shock 3.141593  dx=0.0245
+  method                            shock err  width      RAM ops mass drift  energy lost  steps/meetings | shock velocity | ledger | choices
+  Godunov (exact Riemann)            +0.0e+00      0      438,711     0.0e+00    2.222e-01  123 | no (smeared over cells) | no | 0.01s | CFL=0.5, flux=exact Riemann (entropy branch)
+  Lax-Friedrichs                     +0.0e+00      4      472,566     0.0e+00    3.061e-01  123 | no (smeared over cells) | no | 0.00s | CFL=0.5, flux=Lax-Friedrichs (numerical viscosity dx^2/2dt)
+  MUSCL-minmod, SSP-RK2              +0.0e+00      2    2,672,908     0.0e+00    2.273e-01  153 | no (smeared over cells) | no | 0.03s | CFL=0.4, limiter=minmod, flux=Rusanov, integrator=SSP-RK2
+  Vanishing viscosity (Hopf-Cole)    +0.0e+00      2   34,816,512         n/a          n/a  1 | no (viscous layer) | no | 0.85s | nu=0.01, quadrature=8000
+  Sticky particles (classical model)   +0.0e+00      0       10,924     2.7e-18          n/a  121 collisions | no (float) | no | 0.00s | floats; postulated: free motion, sticking, mass and momentum kept
+  RL (read from the boundary)        +0.0e+00      0        2,771     0.0e+00 resolved units on ledger  121 meetings | yes (+0.000000) | yes | 0.00s | none beyond the assertion (M=256, Q=1e12)
+
+  data=sin  M=256  t=3.0  entropy shock 3.141593  dx=0.0245
+  method                            shock err  width      RAM ops mass drift  energy lost  steps/meetings | shock velocity | ledger | choices
+  Godunov (exact Riemann)            +0.0e+00      0      861,569     0.0e+00    9.453e-01  245 | no (smeared over cells) | no | 0.01s | CFL=0.5, flux=exact Riemann (entropy branch)
+  Lax-Friedrichs                     +0.0e+00      6      941,290     0.0e+00    9.959e-01  245 | no (smeared over cells) | no | 0.01s | CFL=0.5, flux=Lax-Friedrichs (numerical viscosity dx^2/2dt)
+  MUSCL-minmod, SSP-RK2              +0.0e+00      2    5,345,818     0.0e+00    9.549e-01  306 | no (smeared over cells) | no | 0.07s | CFL=0.4, limiter=minmod, flux=Rusanov, integrator=SSP-RK2
+  Vanishing viscosity (Hopf-Cole)    +0.0e+00      2   34,816,512         n/a          n/a  1 | no (viscous layer) | no | 0.62s | nu=0.01, quadrature=8000
+  Sticky particles (classical model)   +0.0e+00      0       14,471     2.7e-18          n/a  185 collisions | no (float) | no | 0.00s | floats; postulated: free motion, sticking, mass and momentum kept
+  RL (read from the boundary)        +0.0e+00      0        3,155     0.0e+00 resolved units on ledger  185 meetings | yes (+0.000000) | yes | 0.00s | none beyond the assertion (M=256, Q=1e12)
+
+  data=sin  M=1024  t=1.5  entropy shock 3.141593  dx=0.0061
+  method                            shock err  width      RAM ops mass drift  energy lost  steps/meetings | shock velocity | ledger | choices
+  Godunov (exact Riemann)            +0.0e+00      0    6,961,344     0.0e+00    2.166e-01  489 | no (smeared over cells) | no | 0.09s | CFL=0.5, flux=exact Riemann (entropy branch)
+  Lax-Friedrichs                     +0.0e+00      4    7,512,018     0.0e+00    2.369e-01  489 | no (smeared over cells) | no | 0.05s | CFL=0.5, flux=Lax-Friedrichs (numerical viscosity dx^2/2dt)
+  MUSCL-minmod, SSP-RK2              +0.0e+00      2   42,652,726     0.0e+00    2.178e-01  612 | no (smeared over cells) | no | 0.58s | CFL=0.4, limiter=minmod, flux=Rusanov, integrator=SSP-RK2
+  Sticky particles (classical model)   +0.0e+00      0       49,223     6.8e-18          n/a  487 collisions | no (float) | no | 0.00s | floats; postulated: free motion, sticking, mass and momentum kept
+  RL (read from the boundary)        +0.0e+00      0       11,111     0.0e+00 resolved units on ledger  487 meetings | yes (+0.000000) | yes | 0.01s | none beyond the assertion (M=1024, Q=1e12)
+
+  data=sin  M=1024  t=3.0  entropy shock 3.141593  dx=0.0061
+  method                            shock err  width      RAM ops mass drift  energy lost  steps/meetings | shock velocity | ledger | choices
+  Godunov (exact Riemann)            +0.0e+00      0   13,726,638     0.0e+00    9.474e-01  978 | no (smeared over cells) | no | 0.20s | CFL=0.5, flux=exact Riemann (entropy branch)
+  Lax-Friedrichs                     +0.0e+00      6   15,024,036     0.0e+00    9.603e-01  978 | no (smeared over cells) | no | 0.11s | CFL=0.5, flux=Lax-Friedrichs (numerical viscosity dx^2/2dt)
+  MUSCL-minmod, SSP-RK2              +0.0e+00      2   85,235,760     0.0e+00    9.499e-01  1223 | no (smeared over cells) | no | 1.16s | CFL=0.4, limiter=minmod, flux=Rusanov, integrator=SSP-RK2
+  Sticky particles (classical model)   -8.9e-16      0       65,468     8.2e-18          n/a  741 collisions | no (float) | no | 0.01s | floats; postulated: free motion, sticking, mass and momentum kept
+  RL (read from the boundary)        +0.0e+00      0       12,635     0.0e+00 resolved units on ledger  741 meetings | yes (+0.000000) | yes | 0.01s | none beyond the assertion (M=1024, Q=1e12)
+
+  data=asym  M=256  t=1.5  entropy shock 3.822257  dx=0.0245
+  method                            shock err  width      RAM ops mass drift  energy lost  steps/meetings | shock velocity | ledger | choices
+  Godunov (exact Riemann)            +2.1e-03      1      596,280     3.5e-16    2.496e-01  168 | no (smeared over cells) | no | 0.01s | CFL=0.5, flux=exact Riemann (entropy branch)
+  Lax-Friedrichs                     -1.9e-03      6      645,456     9.6e-03    3.604e-01  168 | no (smeared over cells) | no | 0.00s | CFL=0.5, flux=Lax-Friedrichs (numerical viscosity dx^2/2dt)
+  MUSCL-minmod, SSP-RK2              +1.9e-03      1    3,668,700     5.7e-06    2.449e-01  210 | no (smeared over cells) | no | 0.05s | CFL=0.4, limiter=minmod, flux=Rusanov, integrator=SSP-RK2
+  Vanishing viscosity (Hopf-Cole)    +7.3e-04      2   34,816,512         n/a          n/a  1 | no (viscous layer) | no | 0.81s | nu=0.01, quadrature=8000
+  Sticky particles (classical model)   -2.3e-06      0       11,081     3.5e-16          n/a  123 collisions | no (float) | no | 0.00s | floats; postulated: free motion, sticking, mass and momentum kept
+  RL (read from the boundary)        -2.3e-06      0        2,783     0.0e+00 resolved units on ledger  123 meetings | yes (+0.355600) | yes | 0.00s | none beyond the assertion (M=256, Q=1e12)
+
+  data=asym  M=256  t=3.0  entropy shock 4.333029  dx=0.0245
+  method                            shock err  width      RAM ops mass drift  energy lost  steps/meetings | shock velocity | ledger | choices
+  Godunov (exact Riemann)            -3.9e-03      1    1,169,248     0.0e+00    1.001e+00  335 | no (smeared over cells) | no | 0.02s | CFL=0.5, flux=exact Riemann (entropy branch)
+  Lax-Friedrichs                     -1.9e-03      7    1,287,070     1.2e-02    1.061e+00  335 | no (smeared over cells) | no | 0.01s | CFL=0.5, flux=Lax-Friedrichs (numerical viscosity dx^2/2dt)
+  MUSCL-minmod, SSP-RK2              +1.6e-03      1    7,319,930     7.0e-06    1.003e+00  419 | no (smeared over cells) | no | 0.09s | CFL=0.4, limiter=minmod, flux=Rusanov, integrator=SSP-RK2
+  Vanishing viscosity (Hopf-Cole)    -9.4e-04      3   34,816,512         n/a          n/a  1 | no (viscous layer) | no | 0.60s | nu=0.01, quadrature=8000
+  Sticky particles (classical model)   -8.4e-08      0       14,623     3.5e-16          n/a  187 collisions | no (float) | no | 0.00s | floats; postulated: free motion, sticking, mass and momentum kept
+  RL (read from the boundary)        -8.4e-08      0        3,167     0.0e+00 resolved units on ledger  187 meetings | yes (+0.331696) | yes | 0.00s | none beyond the assertion (M=256, Q=1e12)
+
+  data=asym  M=1024  t=1.5  entropy shock 3.822257  dx=0.0061
+  method                            shock err  width      RAM ops mass drift  energy lost  steps/meetings | shock velocity | ledger | choices
+  Godunov (exact Riemann)            +1.6e-04      1    9,476,934     7.0e-16    2.348e-01  669 | no (smeared over cells) | no | 0.13s | CFL=0.5, flux=exact Riemann (entropy branch)
+  Lax-Friedrichs                     -5.0e-04      6   10,277,178     2.5e-03    2.620e-01  669 | no (smeared over cells) | no | 0.07s | CFL=0.5, flux=Lax-Friedrichs (numerical viscosity dx^2/2dt)
+  MUSCL-minmod, SSP-RK2              +1.5e-04      2   58,333,878     3.6e-07    2.342e-01  837 | no (smeared over cells) | no | 0.80s | CFL=0.4, limiter=minmod, flux=Rusanov, integrator=SSP-RK2
+  Sticky particles (classical model)   -2.9e-07      0       49,833     7.0e-16          n/a  494 collisions | no (float) | no | 0.00s | floats; postulated: free motion, sticking, mass and momentum kept
+  RL (read from the boundary)        -2.9e-07      0       11,153     0.0e+00 resolved units on ledger  494 meetings | yes (+0.353556) | yes | 0.01s | none beyond the assertion (M=1024, Q=1e12)
+
+  data=asym  M=1024  t=3.0  entropy shock 4.333029  dx=0.0061
+  method                            shock err  width      RAM ops mass drift  energy lost  steps/meetings | shock velocity | ledger | choices
+  Godunov (exact Riemann)            -8.8e-04      1   18,632,588     7.0e-16    9.958e-01  1338 | no (smeared over cells) | no | 0.26s | CFL=0.5, flux=exact Riemann (entropy branch)
+  Lax-Friedrichs                     -3.3e-04      7   20,554,356     3.1e-03    1.012e+00  1338 | no (smeared over cells) | no | 0.15s | CFL=0.5, flux=Lax-Friedrichs (numerical viscosity dx^2/2dt)
+  MUSCL-minmod, SSP-RK2              -1.7e-04      2  116,598,062     4.3e-07    9.970e-01  1673 | no (smeared over cells) | no | 1.59s | CFL=0.4, limiter=minmod, flux=Rusanov, integrator=SSP-RK2
+  Sticky particles (classical model)   -1.9e-06      0       66,335     7.0e-16          n/a  752 collisions | no (float) | no | 0.01s | floats; postulated: free motion, sticking, mass and momentum kept
+  RL (read from the boundary)        -1.9e-06      0       12,701     0.0e+00 resolved units on ledger  752 meetings | yes (+0.332718) | yes | 0.01s | none beyond the assertion (M=1024, Q=1e12)
+
+Table G2 - the cost of the answer in both conventions (RL charged for reading the final addresses;
+  the stage-by-stage traversal is a verification route and is not charged)
+  data      M    t method                            RAM ops     word ops  largest number  exact  RAM ratio  word ratio
+  sin     256  1.5 Godunov (exact Riemann)           438,711      438,711       16 digits     no       158x        7.1x
+  sin     256  1.5 Lax-Friedrichs                    472,566      472,566       16 digits     no       171x        7.7x
+  sin     256  1.5 MUSCL-minmod, SSP-RK2           2,672,908    2,672,908       16 digits     no       965x       43.5x
+  sin     256  1.5 RL (read from the boundary)         2,771       61,499       26 digits    yes   (stage path 632 digits, 121 meetings: not carried)
+  sin     256  3.0 Godunov (exact Riemann)           861,569      861,569       16 digits     no       273x       12.7x
+  sin     256  3.0 Lax-Friedrichs                    941,290      941,290       16 digits     no       298x       13.9x
+  sin     256  3.0 MUSCL-minmod, SSP-RK2           5,345,818    5,345,818       16 digits     no      1694x       78.8x
+  sin     256  3.0 RL (read from the boundary)         3,155       67,835       26 digits    yes   (stage path 663 digits, 185 meetings: not carried)
+  sin    1024  1.5 Godunov (exact Riemann)         6,961,344    6,961,344       16 digits     no       627x       28.2x
+  sin    1024  1.5 Lax-Friedrichs                  7,512,018    7,512,018       16 digits     no       676x       30.4x
+  sin    1024  1.5 MUSCL-minmod, SSP-RK2          42,652,726   42,652,726       16 digits     no      3839x      172.9x
+  sin    1024  1.5 RL (read from the boundary)        11,111      246,725       27 digits    yes   (stage path 2342 digits, 487 meetings: not carried)
+  sin    1024  3.0 Godunov (exact Riemann)        13,726,638   13,726,638       16 digits     no      1086x       50.5x
+  sin    1024  3.0 Lax-Friedrichs                 15,024,036   15,024,036       16 digits     no      1189x       55.3x
+  sin    1024  3.0 MUSCL-minmod, SSP-RK2          85,235,760   85,235,760       16 digits     no      6746x      313.5x
+  sin    1024  3.0 RL (read from the boundary)        12,635      271,871       27 digits    yes   (stage path 2456 digits, 741 meetings: not carried)
+  asym    256  1.5 Godunov (exact Riemann)           596,280      596,280       16 digits     no       214x        9.7x
+  asym    256  1.5 Lax-Friedrichs                    645,456      645,456       16 digits     no       232x       10.5x
+  asym    256  1.5 MUSCL-minmod, SSP-RK2           3,668,700    3,668,700       16 digits     no      1318x       59.4x
+  asym    256  1.5 RL (read from the boundary)         2,783       61,745       26 digits    yes   (stage path 1442 digits, 123 meetings: not carried)
+  asym    256  3.0 Godunov (exact Riemann)         1,169,248    1,169,248       16 digits     no       369x       17.2x
+  asym    256  3.0 Lax-Friedrichs                  1,287,070    1,287,070       16 digits     no       406x       18.9x
+  asym    256  3.0 MUSCL-minmod, SSP-RK2           7,319,930    7,319,930       16 digits     no      2311x      107.5x
+  asym    256  3.0 RL (read from the boundary)         3,167       68,081       26 digits    yes   (stage path 2198 digits, 187 meetings: not carried)
+  asym   1024  1.5 Godunov (exact Riemann)         9,476,934    9,476,934       16 digits     no       850x       38.3x
+  asym   1024  1.5 Lax-Friedrichs                 10,277,178   10,277,178       16 digits     no       921x       41.5x
+  asym   1024  1.5 MUSCL-minmod, SSP-RK2          58,333,878   58,333,878       16 digits     no      5230x      235.7x
+  asym   1024  1.5 RL (read from the boundary)        11,153      247,466       27 digits    yes   (stage path 5806 digits, 494 meetings: not carried)
+  asym   1024  3.0 Godunov (exact Riemann)        18,632,588   18,632,588       16 digits     no      1467x       68.2x
+  asym   1024  3.0 Lax-Friedrichs                 20,554,356   20,554,356       16 digits     no      1618x       75.3x
+  asym   1024  3.0 MUSCL-minmod, SSP-RK2         116,598,062  116,598,062       16 digits     no      9180x      427.1x
+  asym   1024  3.0 RL (read from the boundary)        12,701      273,008       27 digits    yes   (stage path 8840 digits, 752 meetings: not carried)
+
+Table G3 - the classical sticky-particle model (a finite construction) against the RL reading
+  data      M    t  sticky, floats: RAM  sticky, exact: RAM     word ops  digits |  RL reading: RAM   word ops  RAM ratio  word ratio
+  sin     256  1.5               10,924              10,925       68,020      24 |            2,771     61,499       3.9x        1.1x
+  sin     256  3.0               14,471              14,472       90,540      24 |            3,155     67,835       4.6x        1.3x
+  sin    1024  1.5               49,223              49,224      368,784      25 |           11,111    246,725       4.4x        1.5x
+  sin    1024  3.0               65,468              65,469      499,596      24 |           12,635    271,871       5.2x        1.8x
+  asym    256  1.5               11,081              11,081       74,245      26 |            2,783     61,745       4.0x        1.2x
+  asym    256  3.0               14,623              14,623      108,554      26 |            3,167     68,081       4.6x        1.6x
+  asym   1024  1.5               49,833              49,833      556,794      25 |           11,153    247,466       4.5x        2.2x
+  asym   1024  3.0               66,335              66,335      834,133      27 |           12,701    273,008       5.2x        3.1x
+
+Table G4 - the reading far out (asymmetric data, M = 1024): no intermediate stage is formed or charged
+       t  meetings passed over   RAM ops  bound 15M-7  blocks held  largest number  Thm 4(iii) bound | steps a grid scheme must take (CFL 0.5)
+     3.0                   752    12,701       15,353          336       27 digits         29 digits | 1,338
+     6.0                   886    13,505       15,353          309       27 digits         29 digits | 2,676
+    60.0                   973    14,027       15,353          287       28 digits         30 digits | 26,753
+   600.0                   980    14,069       15,353          284       26 digits         31 digits | 267,522
+[PASS] methods.py imports no RL module (syntax tree): imports heapq, math
+[PASS] sin M=256 t=1.5: instrumented RL equals rl_core exactly
+[PASS] sin M=256 t=1.5: the addresses read from the boundary equal the full arrival exactly
+[PASS] sin M=256 t=1.5: the classical sticky-particle model on exact rationals returns the RL reading exactly
+[PASS] sin M=256 t=1.5: every number the reading forms on the way is within M times the same bound  (largest formed 26 digits, bound 30)
+[PASS] sin M=256 t=1.5: final address size bounded by the boundary inputs alone  (largest 24 digits, boundary bound 28; stage path 632 digits over 121 meetings)
+[PASS] sin M=256 t=1.5: gate - every method within 2 dx of the entropy shock  (Godunov +0.0e+00; Lax-Friedrichs +0.0e+00; MUSCL-minmod, +0.0e+00; Vanishing +0.0e+00; Sticky +0.0e+00; RL +0.0e+00)
+[PASS] sin M=256 t=1.5: RL conserves momentum exactly and closes its ledger
+[PASS] sin M=256 t=3.0: instrumented RL equals rl_core exactly
+[PASS] sin M=256 t=3.0: the addresses read from the boundary equal the full arrival exactly
+[PASS] sin M=256 t=3.0: the classical sticky-particle model on exact rationals returns the RL reading exactly
+[PASS] sin M=256 t=3.0: every number the reading forms on the way is within M times the same bound  (largest formed 26 digits, bound 30)
+[PASS] sin M=256 t=3.0: final address size bounded by the boundary inputs alone  (largest 24 digits, boundary bound 28; stage path 663 digits over 185 meetings)
+[PASS] sin M=256 t=3.0: gate - every method within 2 dx of the entropy shock  (Godunov +0.0e+00; Lax-Friedrichs +0.0e+00; MUSCL-minmod, +0.0e+00; Vanishing +0.0e+00; Sticky +0.0e+00; RL +0.0e+00)
+[PASS] sin M=256 t=3.0: RL conserves momentum exactly and closes its ledger
+[PASS] sin M=1024 t=1.5: instrumented RL equals rl_core exactly
+[PASS] sin M=1024 t=1.5: the addresses read from the boundary equal the full arrival exactly
+[PASS] sin M=1024 t=1.5: the classical sticky-particle model on exact rationals returns the RL reading exactly
+[PASS] sin M=1024 t=1.5: every number the reading forms on the way is within M times the same bound  (largest formed 27 digits, bound 32)
+[PASS] sin M=1024 t=1.5: final address size bounded by the boundary inputs alone  (largest 25 digits, boundary bound 29; stage path 2342 digits over 487 meetings)
+[PASS] sin M=1024 t=1.5: gate - every method within 2 dx of the entropy shock  (Godunov +0.0e+00; Lax-Friedrichs +0.0e+00; MUSCL-minmod, +0.0e+00; Sticky +0.0e+00; RL +0.0e+00)
+[PASS] sin M=1024 t=1.5: RL conserves momentum exactly and closes its ledger
+[PASS] sin M=1024 t=3.0: instrumented RL equals rl_core exactly
+[PASS] sin M=1024 t=3.0: the addresses read from the boundary equal the full arrival exactly
+[PASS] sin M=1024 t=3.0: the classical sticky-particle model on exact rationals returns the RL reading exactly
+[PASS] sin M=1024 t=3.0: every number the reading forms on the way is within M times the same bound  (largest formed 27 digits, bound 32)
+[PASS] sin M=1024 t=3.0: final address size bounded by the boundary inputs alone  (largest 24 digits, boundary bound 29; stage path 2456 digits over 741 meetings)
+[PASS] sin M=1024 t=3.0: gate - every method within 2 dx of the entropy shock  (Godunov +0.0e+00; Lax-Friedrichs +0.0e+00; MUSCL-minmod, +0.0e+00; Sticky -8.9e-16; RL +0.0e+00)
+[PASS] sin M=1024 t=3.0: RL conserves momentum exactly and closes its ledger
+[PASS] asym M=256 t=1.5: instrumented RL equals rl_core exactly
+[PASS] asym M=256 t=1.5: the addresses read from the boundary equal the full arrival exactly
+[PASS] asym M=256 t=1.5: the classical sticky-particle model on exact rationals returns the RL reading exactly
+[PASS] asym M=256 t=1.5: every number the reading forms on the way is within M times the same bound  (largest formed 26 digits, bound 30)
+[PASS] asym M=256 t=1.5: final address size bounded by the boundary inputs alone  (largest 26 digits, boundary bound 28; stage path 1442 digits over 123 meetings)
+[PASS] asym M=256 t=1.5: gate - every method within 2 dx of the entropy shock  (Godunov +2.1e-03; Lax-Friedrichs -1.9e-03; MUSCL-minmod, +1.9e-03; Vanishing +7.3e-04; Sticky -2.3e-06; RL -2.3e-06)
+[PASS] asym M=256 t=1.5: RL conserves momentum exactly and closes its ledger
+[PASS] asym M=256 t=3.0: instrumented RL equals rl_core exactly
+[PASS] asym M=256 t=3.0: the addresses read from the boundary equal the full arrival exactly
+[PASS] asym M=256 t=3.0: the classical sticky-particle model on exact rationals returns the RL reading exactly
+[PASS] asym M=256 t=3.0: every number the reading forms on the way is within M times the same bound  (largest formed 26 digits, bound 30)
+[PASS] asym M=256 t=3.0: final address size bounded by the boundary inputs alone  (largest 26 digits, boundary bound 28; stage path 2198 digits over 187 meetings)
+[PASS] asym M=256 t=3.0: gate - every method within 2 dx of the entropy shock  (Godunov -3.9e-03; Lax-Friedrichs -1.9e-03; MUSCL-minmod, +1.6e-03; Vanishing -9.4e-04; Sticky -8.4e-08; RL -8.4e-08)
+[PASS] asym M=256 t=3.0: RL conserves momentum exactly and closes its ledger
+[PASS] asym M=1024 t=1.5: instrumented RL equals rl_core exactly
+[PASS] asym M=1024 t=1.5: the addresses read from the boundary equal the full arrival exactly
+[PASS] asym M=1024 t=1.5: the classical sticky-particle model on exact rationals returns the RL reading exactly
+[PASS] asym M=1024 t=1.5: every number the reading forms on the way is within M times the same bound  (largest formed 27 digits, bound 32)
+[PASS] asym M=1024 t=1.5: final address size bounded by the boundary inputs alone  (largest 25 digits, boundary bound 29; stage path 5806 digits over 494 meetings)
+[PASS] asym M=1024 t=1.5: gate - every method within 2 dx of the entropy shock  (Godunov +1.6e-04; Lax-Friedrichs -5.0e-04; MUSCL-minmod, +1.5e-04; Sticky -2.9e-07; RL -2.9e-07)
+[PASS] asym M=1024 t=1.5: RL conserves momentum exactly and closes its ledger
+[PASS] asym M=1024 t=3.0: instrumented RL equals rl_core exactly
+[PASS] asym M=1024 t=3.0: the addresses read from the boundary equal the full arrival exactly
+[PASS] asym M=1024 t=3.0: the classical sticky-particle model on exact rationals returns the RL reading exactly
+[PASS] asym M=1024 t=3.0: every number the reading forms on the way is within M times the same bound  (largest formed 27 digits, bound 32)
+[PASS] asym M=1024 t=3.0: final address size bounded by the boundary inputs alone  (largest 27 digits, boundary bound 29; stage path 8840 digits over 752 meetings)
+[PASS] asym M=1024 t=3.0: gate - every method within 2 dx of the entropy shock  (Godunov -8.8e-04; Lax-Friedrichs -3.3e-04; MUSCL-minmod, -1.7e-04; Sticky -1.9e-06; RL -1.9e-06)
+[PASS] asym M=1024 t=3.0: RL conserves momentum exactly and closes its ledger
+[PASS] RL reading costs less than every classical scheme at every row, in RAM and in word operations
+[PASS] measured against the entropy reference, the RL reading is closer than every grid scheme and the viscous solution at every asymmetric row
+[PASS] RL reading costs no more than the classical sticky-particle model: RAM operations at every row, word operations at the same exact resolution
+[PASS] the reading is charged at most 15M - 7 operations and holds at most M blocks at every row of Tables G1-G2
+[PASS] far out (t = 3 to 600) the reading equals the arrival exactly, stays within 15M - 7 operations, M blocks and the Theorem 4(iii) bound  (RAM operations 12,701 to 14,069 while the stage grows 200-fold)
+62/62 checks pass

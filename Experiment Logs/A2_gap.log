@@ -1,0 +1,143 @@
+Table A3 - close in (t = 0.5, before any meeting): every resolution against the finite answer
+      M meetings  continuum max dev    Godunov    Lax-Fr.      MUSCL     RL
+    256        0            5.0e-13    1.5e-02    3.0e-02    2.3e-03  exact
+   1024        0            5.0e-13    3.7e-03    7.8e-03    3.8e-04  exact
+Table A4 - the fold. Continuum gradient catastrophe t* = 0.992248062016 (foot 3.266674); finite first meeting t_m
+      M              t_m  window t_m - t*  continuum jump in window  finite meetings
+     64   0.992998565301        7.505e-04 9.653e-02 (t=0.992623314)                0
+    256   0.992275421880        2.736e-05 1.844e-02 (t=0.992261742)                0
+   1024   0.992252339221        4.277e-06                                          0
+   4096   0.992248402052        3.400e-07                                          0
+Table A5 - further out in time (stage) and across the positional count M: deviation of the shock address
+  from the finite answer; continuum = exact entropy solution of the idealization; disagreement = parcels the
+  continuum places in the shock that the finite answer leaves free, or the reverse
+      M    t   finite shock members  continuum disagree    Godunov    Lax-Fr.      MUSCL     RL | max value dev at free parcels (God / LF / MUSCL)
+     64  1.5    3.822263630      31  -7.11e-06        0                                   exact | 
+     64  3.0    4.333001831      48  +2.72e-05        0                                   exact | 
+     64  4.5    4.825533492      53  -8.92e-04        0                                   exact | 
+     64  6.0    5.308350785      55  +2.12e-04        0                                   exact | 
+     64  7.5    5.788964189      57  -4.68e-04        0                                   exact | 
+    256  1.5    3.822254228     124  +2.29e-06        0  +2.13e-03  -1.95e-03  +1.87e-03  exact | 5.4e-01 / 8.6e-01 / 5.8e-01
+    256  3.0    4.333028991     188  +8.35e-08        0  -3.86e-03  -1.92e-03  +1.61e-03  exact | 3.0e-02 / 5.4e-01 / 4.8e-02
+    256  4.5    4.824653214     210  -1.14e-05        0  -8.10e-03  -5.32e-03  +2.04e-03  exact | 4.2e-03 / 4.0e-01 / 1.2e-02
+    256  6.0    5.308584493     222  -2.22e-05        0  -1.03e-02  -6.64e-03  -2.57e-04  exact | 3.7e-03 / 2.8e-01 / 1.7e-03
+    256  7.5    5.788477037     229  +1.92e-05        0  -1.65e-02  -1.53e-02  +1.18e-03  exact | 2.3e-02 / 2.8e-01 / 1.8e-03
+   1024  1.5    3.822256225     495  +2.92e-07        0  +1.56e-04  -4.98e-04  +1.54e-04  exact | 6.2e-01 / 9.7e-01 / 6.9e-01
+   1024  3.0    4.333027155     753  +1.92e-06        0  -8.81e-04  -3.28e-04  -1.72e-04  exact | 1.5e-01 / 6.4e-01 / 3.2e-01
+   1024  4.5    4.824643776     841  -1.94e-06        0  -1.78e-03  -9.86e-04  -1.14e-04  exact | 6.3e-03 / 3.6e-01 / 3.0e-03
+   1024  6.0    5.308556940     887  +5.38e-06        0  -2.43e-03  -1.29e-03  -8.82e-05  exact | 6.3e-01 / 4.6e-01 / 4.2e-01
+   1024  7.5    5.788497641     917  -1.41e-06        0  -3.72e-03  -2.36e-03  +2.00e-04  exact | 8.5e-04 / 1.8e-01 / 1.8e-04
+   4096  1.5    3.822256568    1982  -5.17e-08        0                                   exact | 
+   4096  3.0    4.333029083    3011  -8.30e-09        0                                   exact | 
+   4096  4.5    4.824641749    3363  +8.46e-08        0                                   exact | 
+   4096  6.0    5.308562370    3550  -5.32e-08        0                                   exact | 
+   4096  7.5    5.788496377    3667  -1.45e-07        0                                   exact | 
+Table A6 - value resolution Q (M = 1024): the finite answer moves with the asserted resolution; the
+  continuum cannot carry Q and stays where it is
+     t       Q   finite shock members  continuum    Godunov     RL
+   1.5   1e+01    3.822912495     513  -6.56e-04  -1.14e-04  exact
+   1.5   1e+02    3.822201583     496  +5.49e-05  +2.09e-04  exact
+   1.5   1e+03    3.822237922     495  +1.86e-05  +1.64e-04  exact
+   1.5   1e+04    3.822258225     495  -1.71e-06  +1.55e-04  exact
+   1.5   1e+06    3.822256225     495  +2.91e-07  +1.56e-04  exact
+   1.5   1e+12    3.822256225     495  +2.92e-07  +1.56e-04  exact
+   3.0   1e+01    4.331675559     749  +1.35e-03  +2.94e-04  exact
+   3.0   1e+02    4.333360754     753  -3.32e-04  -1.00e-03  exact
+   3.0   1e+03    4.333001723     753  +2.74e-05  -8.72e-04  exact
+   3.0   1e+04    4.333028416     753  +6.58e-07  -8.81e-04  exact
+   3.0   1e+06    4.333027161     753  +1.91e-06  -8.81e-04  exact
+   3.0   1e+12    4.333027155     753  +1.92e-06  -8.81e-04  exact
+   6.0   1e+01    5.308234160     887  +3.28e-04  -2.31e-03  exact
+   6.0   1e+02    5.309223228     886  -6.61e-04  -2.57e-03  exact
+   6.0   1e+03    5.308481494     888  +8.08e-05  -2.42e-03  exact
+   6.0   1e+04    5.308558010     887  +4.31e-06  -2.43e-03  exact
+   6.0   1e+06    5.308556989     887  +5.33e-06  -2.43e-03  exact
+   6.0   1e+12    5.308556940     887  +5.38e-06  -2.43e-03  exact
+[PASS] A2.0 workload: the asserted contents are nonempty, carry both orientations, and are asymmetric
+[PASS] A2.1 M=256, t=0.5: ground truth by two independent exact routes; ledger closes
+[PASS] A2.2 M=256, t=0.5: anchored - the continuum equals the finite answer at every parcel (rendering precision)  (max 5.0e-13)
+[PASS] A2.2 M=256, t=0.5: every computed continuum already departs from the finite answer  (Godunov 1.5e-02, Lax-Friedrichs 3.0e-02, MUSCL 2.3e-03)
+[PASS] A2.1 M=1024, t=0.5: ground truth by two independent exact routes; ledger closes
+[PASS] A2.2 M=1024, t=0.5: anchored - the continuum equals the finite answer at every parcel (rendering precision)  (max 5.0e-13)
+[PASS] A2.2 M=1024, t=0.5: every computed continuum already departs from the finite answer  (Godunov 3.7e-03, Lax-Friedrichs 7.8e-03, MUSCL 3.8e-04)
+[PASS] A2.3 M=64: inside the window the continuum holds a shock of finite jump; the finite problem holds none  (jump 9.653e-02, finite meetings 0)
+[PASS] A2.3 M=64: the finite problem has no meeting at the continuum catastrophe t*; first meeting strictly later  (t_m - t* = 7.505e-04)
+[PASS] A2.3 M=256: inside the window the continuum holds a shock of finite jump; the finite problem holds none  (jump 1.844e-02, finite meetings 0)
+[PASS] A2.3 M=256: the finite problem has no meeting at the continuum catastrophe t*; first meeting strictly later  (t_m - t* = 2.736e-05)
+[PASS] A2.3 M=1024: the finite problem has no meeting at the continuum catastrophe t*; first meeting strictly later  (t_m - t* = 4.277e-06)
+[PASS] A2.3 M=4096: the finite problem has no meeting at the continuum catastrophe t*; first meeting strictly later  (t_m - t* = 3.400e-07)
+[PASS] A2.1 M=64, t=1.5: ground truth by two independent exact routes; ledger closes  (30 meetings)
+[PASS] A2.4 M=64, t=1.5: anchored away from the shock - the continuum equals the finite answer at every free parcel  (33 free, max 7.3e-13)
+[PASS] A2.1 M=64, t=3.0: ground truth by two independent exact routes; ledger closes  (47 meetings)
+[PASS] A2.4 M=64, t=3.0: anchored away from the shock - the continuum equals the finite answer at every free parcel  (16 free, max 1.5e-12)
+[PASS] A2.1 M=64, t=4.5: ground truth by two independent exact routes; ledger closes  (52 meetings)
+[PASS] A2.4 M=64, t=4.5: anchored away from the shock - the continuum equals the finite answer at every free parcel  (11 free, max 2.2e-12)
+[PASS] A2.1 M=64, t=6.0: ground truth by two independent exact routes; ledger closes  (54 meetings)
+[PASS] A2.4 M=64, t=6.0: anchored away from the shock - the continuum equals the finite answer at every free parcel  (9 free, max 2.8e-12)
+[PASS] A2.1 M=64, t=7.5: ground truth by two independent exact routes; ledger closes  (56 meetings)
+[PASS] A2.4 M=64, t=7.5: anchored away from the shock - the continuum equals the finite answer at every free parcel  (7 free, max 2.8e-12)
+[PASS] A2.1 M=256, t=1.5: ground truth by two independent exact routes; ledger closes  (123 meetings)
+[PASS] A2.4 M=256, t=1.5: anchored away from the shock - the continuum equals the finite answer at every free parcel  (132 free, max 7.5e-13)
+[PASS] A2.1 M=256, t=3.0: ground truth by two independent exact routes; ledger closes  (187 meetings)
+[PASS] A2.4 M=256, t=3.0: anchored away from the shock - the continuum equals the finite answer at every free parcel  (68 free, max 1.5e-12)
+[PASS] A2.1 M=256, t=4.5: ground truth by two independent exact routes; ledger closes  (209 meetings)
+[PASS] A2.4 M=256, t=4.5: anchored away from the shock - the continuum equals the finite answer at every free parcel  (46 free, max 2.2e-12)
+[PASS] A2.1 M=256, t=6.0: ground truth by two independent exact routes; ledger closes  (221 meetings)
+[PASS] A2.4 M=256, t=6.0: anchored away from the shock - the continuum equals the finite answer at every free parcel  (34 free, max 2.9e-12)
+[PASS] A2.1 M=256, t=7.5: ground truth by two independent exact routes; ledger closes  (228 meetings)
+[PASS] A2.4 M=256, t=7.5: anchored away from the shock - the continuum equals the finite answer at every free parcel  (27 free, max 3.7e-12)
+[PASS] A2.1 M=1024, t=1.5: ground truth by two independent exact routes; ledger closes  (494 meetings)
+[PASS] A2.4 M=1024, t=1.5: anchored away from the shock - the continuum equals the finite answer at every free parcel  (529 free, max 7.5e-13)
+[PASS] A2.1 M=1024, t=3.0: ground truth by two independent exact routes; ledger closes  (752 meetings)
+[PASS] A2.4 M=1024, t=3.0: anchored away from the shock - the continuum equals the finite answer at every free parcel  (271 free, max 1.5e-12)
+[PASS] A2.1 M=1024, t=4.5: ground truth by two independent exact routes; ledger closes  (840 meetings)
+[PASS] A2.4 M=1024, t=4.5: anchored away from the shock - the continuum equals the finite answer at every free parcel  (183 free, max 2.2e-12)
+[PASS] A2.1 M=1024, t=6.0: ground truth by two independent exact routes; ledger closes  (886 meetings)
+[PASS] A2.4 M=1024, t=6.0: anchored away from the shock - the continuum equals the finite answer at every free parcel  (137 free, max 3.0e-12)
+[PASS] A2.1 M=1024, t=7.5: ground truth by two independent exact routes; ledger closes  (916 meetings)
+[PASS] A2.4 M=1024, t=7.5: anchored away from the shock - the continuum equals the finite answer at every free parcel  (107 free, max 3.7e-12)
+[PASS] A2.1 M=4096, t=1.5: ground truth by two independent exact routes; ledger closes  (1981 meetings)
+[PASS] A2.4 M=4096, t=1.5: anchored away from the shock - the continuum equals the finite answer at every free parcel  (2114 free, max 7.5e-13)
+[PASS] A2.1 M=4096, t=3.0: ground truth by two independent exact routes; ledger closes  (3010 meetings)
+[PASS] A2.4 M=4096, t=3.0: anchored away from the shock - the continuum equals the finite answer at every free parcel  (1085 free, max 1.5e-12)
+[PASS] A2.1 M=4096, t=4.5: ground truth by two independent exact routes; ledger closes  (3362 meetings)
+[PASS] A2.4 M=4096, t=4.5: anchored away from the shock - the continuum equals the finite answer at every free parcel  (733 free, max 2.2e-12)
+[PASS] A2.1 M=4096, t=6.0: ground truth by two independent exact routes; ledger closes  (3549 meetings)
+[PASS] A2.4 M=4096, t=6.0: anchored away from the shock - the continuum equals the finite answer at every free parcel  (546 free, max 3.0e-12)
+[PASS] A2.1 M=4096, t=7.5: ground truth by two independent exact routes; ledger closes  (3666 meetings)
+[PASS] A2.4 M=4096, t=7.5: anchored away from the shock - the continuum equals the finite answer at every free parcel  (429 free, max 3.7e-12)
+[PASS] A2.5 M=256: every computed continuum departs from the finite shock at every stage after the first meeting
+[PASS] A2.5 M=256: Godunov (first order) departure grows further out in time (t=7.5 vs t=1.5, at least 3x)  (2.13e-03 -> 1.65e-02)
+[PASS] A2.5 M=256: Lax-Friedrichs (first order) departure grows further out in time (t=7.5 vs t=1.5, at least 3x)  (1.95e-03 -> 1.53e-02)
+[PASS] A2.5 M=1024: every computed continuum departs from the finite shock at every stage after the first meeting
+[PASS] A2.5 M=1024: Godunov (first order) departure grows further out in time (t=7.5 vs t=1.5, at least 3x)  (1.56e-04 -> 3.72e-03)
+[PASS] A2.5 M=1024: Lax-Friedrichs (first order) departure grows further out in time (t=7.5 vs t=1.5, at least 3x)  (4.98e-04 -> 2.36e-03)
+[PASS] A2.5 the continuum idealization departs from the finite shock at every row (it is never the finite answer)
+[PASS] A2.6 across the positional count: the idealization departure is largest at the coarsest count and shrinks as M grows  (M=64: 8.9e-04, M=256: 2.2e-05, M=1024: 5.4e-06, M=4096: 1.5e-07)
+[PASS] A2.6 the idealization departure stays within 0.2 a^2 at every row (set by the count, not by the stage)
+[PASS] A2.6 across the positional count: the computed continuum (Godunov) departure shrinks as M grows  (M=256: 1.7e-02, M=1024: 3.7e-03)
+[PASS] A2.1 M=1024, t=1.5, Q=1e+01: ground truth by two independent exact routes; ledger closes
+[PASS] A2.1 M=1024, t=1.5, Q=1e+02: ground truth by two independent exact routes; ledger closes
+[PASS] A2.1 M=1024, t=1.5, Q=1e+03: ground truth by two independent exact routes; ledger closes
+[PASS] A2.1 M=1024, t=1.5, Q=1e+04: ground truth by two independent exact routes; ledger closes
+[PASS] A2.1 M=1024, t=1.5, Q=1e+06: ground truth by two independent exact routes; ledger closes
+[PASS] A2.1 M=1024, t=1.5, Q=1e+12: ground truth by two independent exact routes; ledger closes
+[PASS] A2.7 t=1.5: the idealization departure at the coarsest resolution (Q=10) is at least 10x that at Q=1e12  (6.56e-04 vs 2.92e-07)
+[PASS] A2.1 M=1024, t=3.0, Q=1e+01: ground truth by two independent exact routes; ledger closes
+[PASS] A2.1 M=1024, t=3.0, Q=1e+02: ground truth by two independent exact routes; ledger closes
+[PASS] A2.1 M=1024, t=3.0, Q=1e+03: ground truth by two independent exact routes; ledger closes
+[PASS] A2.1 M=1024, t=3.0, Q=1e+04: ground truth by two independent exact routes; ledger closes
+[PASS] A2.1 M=1024, t=3.0, Q=1e+06: ground truth by two independent exact routes; ledger closes
+[PASS] A2.1 M=1024, t=3.0, Q=1e+12: ground truth by two independent exact routes; ledger closes
+[PASS] A2.7 t=3.0: the idealization departure at the coarsest resolution (Q=10) is at least 10x that at Q=1e12  (1.35e-03 vs 1.92e-06)
+[PASS] A2.1 M=1024, t=6.0, Q=1e+01: ground truth by two independent exact routes; ledger closes
+[PASS] A2.1 M=1024, t=6.0, Q=1e+02: ground truth by two independent exact routes; ledger closes
+[PASS] A2.1 M=1024, t=6.0, Q=1e+03: ground truth by two independent exact routes; ledger closes
+[PASS] A2.1 M=1024, t=6.0, Q=1e+04: ground truth by two independent exact routes; ledger closes
+[PASS] A2.1 M=1024, t=6.0, Q=1e+06: ground truth by two independent exact routes; ledger closes
+[PASS] A2.1 M=1024, t=6.0, Q=1e+12: ground truth by two independent exact routes; ledger closes
+[PASS] A2.7 t=6.0: the idealization departure at the coarsest resolution (Q=10) is at least 10x that at Q=1e12  (3.28e-04 vs 5.38e-06)
+[PASS] A2.8 fault caught: an arrival with a wrong aggregate law disagrees with the independent route
+[PASS] A2.8 fault caught: the same route carried in floats is not the exact finite answer
+[PASS] A2.8 fault caught: the continuum shock reported as the finite answer fails exactness
+87/87 checks pass

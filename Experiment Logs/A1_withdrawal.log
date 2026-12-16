@@ -1,0 +1,26 @@
+Table A1 - cumulative withdrawal (the form of PvNP Appendix A)
+  withdrawn                                classical (the PDE as posed)                       RL arrival
+  nothing withdrawn                        completes                                          completes, identical answer
+  the derivative                           fails: the derivative                              completes, identical answer
+  + the limit (continuation, R1)           fails: the derivative                              completes, identical answer
+  + rendered real magnitudes               fails: rendered real magnitudes                    completes, identical answer
+  + the completed collection of points     fails: rendered real magnitudes                    completes, identical answer
+Table A2 - single withdrawal (each object alone)
+  the derivative                           fails: the derivative                              completes, identical answer
+  the limit (continuation, R1)             fails: the limit (continuation, R1)                completes, identical answer
+  rendered real magnitudes                 fails: rendered real magnitudes                    completes, identical answer
+  the completed collection of points       fails: the completed collection of points          completes, identical answer
+[PASS] workload: the asserted contents are nonempty and carry both orientations
+[PASS] rl_core imports only fractions (syntax tree)
+[PASS] rl_core names no continuum object, no transcendental, no float (syntax tree)
+[PASS] rl_core contains no float literal (syntax tree)
+[PASS] nothing withdrawn: both complete with the same shock address  (RL 3.141592654 classical 3.141592654)
+[PASS] nothing withdrawn: same absorbed set  (46 absorbed)
+[PASS] nothing withdrawn: same positions of the parcels not absorbed  (max dev 1.3e-12)
+[PASS] cumulative: classical completes only with nothing withdrawn
+[PASS] cumulative: RL completes at every row with the identical answer (exact)
+[PASS] cumulative: with every object withdrawn the classical resolution cannot be stated
+[PASS] single: each continuum object is load-bearing for the classical resolution
+[PASS] single: RL completes with the identical answer under every single withdrawal
+[PASS] fault caught: a resolution reaching for the limit fails at that reach
+13/13 checks pass
